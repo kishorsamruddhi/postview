@@ -57,13 +57,3 @@ npm run preview
 
 ---
 
-## License
-
-This project is **MIT Licensed**.
-
-```
-
-You can **create a file named `README.md`** in the root of your project, paste this content, and it will render nicely on GitHub.  
-
-Do you want me to also **add a quick screenshot section** to show the gallery visually on GitHub?
-```
